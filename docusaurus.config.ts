@@ -46,14 +46,17 @@ const config: Config = {
   // 画像を押すと拡大 (スマホでパネルの字を読めるように)
   plugins: ['docusaurus-plugin-image-zoom'],
   clientModules: ['./src/clientModules/openImageOnPhone.js'],
-  themes: [
-    [
-      '@easyops-cn/docusaurus-search-local',
-      {hashed: true, language: ['ja', 'en'], docsRouteBasePath: '/', indexBlog: false, indexPages: false},
-    ],
-  ],
 
   themeConfig: {
+    // 検索は Algolia DocSearch。apiKey は検索専用 (公開してよい) キー。
+    // contextualSearch: language / docusaurus_tag の facet で絞る。
+    // インデックスにその facet が無いと結果が 0 件になるので、クローラー設定と Facets 登録が前提
+    algolia: {
+      appId: 'UW7SWCPHY8',
+      apiKey: '6b68a593a95f511af1728669ecdda64d',
+      indexName: 'OverRec-Dosc',
+      contextualSearch: true,
+    },
     colorMode: {respectPrefersColorScheme: true},
     zoom: {
       selector: '.markdown img',
