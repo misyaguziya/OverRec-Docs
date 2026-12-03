@@ -39,7 +39,8 @@ Switching between the panel and the small sign leaves the preview out.
 
 ## What it shows {#what}
 
-- OBS's **current scene** (what goes into the recording or the stream). Switch scenes and the preview changes too.
+- The full **current OBS scene** (what goes into your recording or stream) appears at its original aspect ratio. For a 9:16 stream, you can check the whole portrait frame on your wrist.
+- If the scene's aspect ratio changes while the preview is open, the preview adjusts automatically. The handle for closing it stays on the picture’s right edge.
 - It works without recording or streaming.
 - It is for checking, so it is not smooth (it updates from a few to a dozen or so times a second). There is no sound.
 - The preview is only for looking: pressing it does nothing. A **dot** shows where you are pointing, so the handle that puts it away is easy to aim at.
@@ -47,7 +48,7 @@ Switching between the panel and the small sign leaves the preview out.
 ## Where it appears, and its size {#place}
 
 - The preview is always to the right of the panel (or the small sign). [Grab and move](/start/basics#grab) the panel and it moves along.
-- Its size follows the panel's. To see it bigger, make the panel bigger.
+- The preview's longer side matches the panel's width. This limits the height of a portrait preview. To see it bigger, make the panel bigger.
 - When you turn your wrist away and the panel goes, so does the preview. Look at your wrist again and it is back.
 
 ## Load on OBS {#load}
