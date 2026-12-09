@@ -110,10 +110,13 @@ How OBS is used: the replay, the mic, where things are saved.
 
 ![The settings window's "OBS"](../img/settings-obs.png)
 
+{/* TODO: Retake settings-obs.png with “Start each replay fresh” visible. */}
+
 | Item | What it does |
 |---|---|
 | Replay buffer | Choose the length "Save replay" keeps (30 s, 60 s or 120 s) and press **"Set up in OBS"** |
 | Start the replay buffer on launch | Starts the replay buffer on connecting to OBS, when it is stopped (on at first) |
+| Start each replay fresh | Stops and restarts the replay buffer after a save, so the next replay does not repeat it. About 1 second right after each save is not kept. Also in [the panel's settings](/settings/vr) (off at first) |
 | Mic input | The OBS audio input that the panel's mic button switches. Left at "Mic (OBS default)", the mic set in OBS is used |
 | Save location | "Open folder" opens OBS's recording folder (where replays and screenshots are saved) |
 | Chapters | Whether the connected OBS can add chapters |
@@ -130,10 +133,13 @@ How the wrist panel appears, and the controller buttons.
 
 ![The settings window's "VR controls"](../img/settings-vr.png)
 
+{/* TODO: Retake settings-vr.png with “Home screen layout” visible. */}
+
 | Item | What it does |
 |---|---|
 | Make the wrist panel small | Shows only [the small sign](/customize#mini) on the wrist |
 | Haptic feedback | The controller's vibration on pointing, pressing and so on (on at first) |
+| Home screen layout | [Move, resize, add or remove buttons](/customize#home-layout) on the wrist panel. You can also [add a button for a specific scene or source](/customize#obs-buttons). |
 | Cannot find the wrist panel | "Back to wrist" puts the panel back at its first place and size |
 | Controller bindings | "Open bindings" opens SteamVR's [bindings window](/customize#bindings) (while SteamVR is running) |
 

@@ -1,10 +1,29 @@
 ---
 sidebar_position: 5
 title: Customizing
-description: Change the panel's position and size, the small sign, which hand, and the controller bindings.
+description: Arrange the buttons on your wrist panel, change its position and size, and choose your controller bindings.
 ---
 
 # Customizing
+
+## Home screen layout {#home-layout}
+
+Open **“VR controls” → “Home screen layout”** in the PC settings. The preview lets you arrange and resize the buttons you use with OBS. When you choose NVIDIA App as your recorder, the wrist panel uses its dedicated NVIDIA App layout.
+
+- **Move or resize a button.** Drag the button to move it on the 6×6 grid. Drag an edge or corner to resize it. Buttons in the way move into an open space.
+- **Remove or add a button.** Point at a button and click “×” to remove it. Under “Add a button”, choose a control such as “+ Pause” to place it on the panel. If you run out of room, remove another button or make one smaller first.
+- **Undo a change.** Choose “Undo” or press Ctrl+Z to return to the previous layout. Choose “Back to the default” to restore the entire starting layout.
+
+### Add scene and source buttons {#obs-buttons}
+
+Connect OverRec to OBS, then find **“Add from OBS”** in “Home screen layout”.
+
+| Button to add | How to choose and use it |
+|---|---|
+| Switch to a scene | Choose “+ Scene…” and select a scene by name. Press its button on your wrist to switch to that scene. The current scene shows “On air”. |
+| Show or hide a source | Choose “+ Source…” and select the source under its scene name. Each press on your wrist switches the source between “Shown” and “Hidden”. You can select sources at the top level of a scene. Sources inside a group cannot be selected here. |
+
+If you rename or delete a scene or source in OBS, its button on your wrist shows “Not found”. Remove the button from the layout preview and select the scene or source you want to use.
 
 ## Position and size {#place}
 
@@ -44,10 +63,11 @@ Turn it off from ⚙ on the panel or "VR controls" in the PC settings window.
 
 ## Controller bindings {#bindings}
 
-You can work OBS straight from controller buttons, without opening the panel. These six can be bound:
+You can bind the following OBS actions to controller buttons and use them without opening the panel.
 
 - Save replay
 - Start / stop recording
+- [Pause / resume recording](/panel#pause) (`pause`)
 - Mute the mic
 - Screenshot
 - Chapter

@@ -23,6 +23,8 @@ When the recorder is NVIDIA App, there are three buttons: record, save replay an
 When the button says "Start replay", OBS's replay buffer is stopped. Pressing it starts it.
 By default it starts by itself when OverRec connects to OBS.
 
+If you save replays close together and want each clip to start fresh, turn on [Start each replay fresh](/settings/pc#obs).
+
 ## Record and Stream {#record}
 
 Pressing starts it: the button turns red and shows the elapsed time.
@@ -30,6 +32,14 @@ Pressing starts it: the button turns red and shows the elapsed time.
 To stop, **press again to confirm**. One press shows "Press again to stop"; press once more. Left alone for a few seconds, it goes back.
 
 The stream destination, quality and so on are what you set in OBS.
+
+### Pause a recording {#pause}
+
+“Pause” is not on the home screen at first. Open “VR controls” → [Home screen layout](/customize#home-layout) in the PC settings, make room for it, then choose **“+ Pause”** under “Add a button”.
+
+While recording, press “Pause”. The record button shows “PAUSED” and the elapsed time stops. “Pause” changes to **“Resume”** and both buttons turn amber. Press “Resume” to continue recording to the same file. If you make the panel small, the sign on your wrist also shows “PAUSED” and the elapsed time.
+
+You can also [bind a controller button](/customize#bindings) to pause and resume without opening the panel.
 
 ## Mic {#mic}
 
