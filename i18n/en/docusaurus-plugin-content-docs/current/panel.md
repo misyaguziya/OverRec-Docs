@@ -39,6 +39,8 @@ The stream destination, quality and so on are what you set in OBS.
 
 While recording, press “Pause”. The record button shows “PAUSED” and the elapsed time stops. “Pause” changes to **“Resume”** and both buttons turn amber. Press “Resume” to continue recording to the same file. If you make the panel small, the sign on your wrist also shows “PAUSED” and the elapsed time.
 
+![The panel while paused. The record button shows “PAUSED” and the elapsed time, next to “Resume”](./img/panel-paused.png)
+
 You can also [bind a controller button](/customize#bindings) to pause and resume without opening the panel.
 
 ## Mic {#mic}

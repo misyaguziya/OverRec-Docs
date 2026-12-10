@@ -10,8 +10,6 @@ In VR, press **⚙** at the top right of the panel. "＜" at the top left goes b
 
 ![The panel's settings](../img/panel-settings.png)
 
-{/* TODO: Retake panel-settings.png with all three settings under “Behaviour” visible. */}
-
 | Item | What it does |
 |---|---|
 | Recorder | Whether OBS is connected, and to where. ⟳ (Reconnect) connects again. **OBS / NVIDIA** switches the recorder OverRec works ([Recording with NVIDIA App](/nvidia)) |

@@ -10,6 +10,8 @@ description: Arrange the buttons on your wrist panel, change its position and si
 
 Open **“VR controls” → “Home screen layout”** in the PC settings. The preview lets you arrange and resize the buttons you use with OBS. When you choose NVIDIA App as your recorder, the wrist panel uses its dedicated NVIDIA App layout.
 
+![“VR controls” → “Home screen layout” in the PC settings, with a preview to drag buttons on](./img/settings-vr.png)
+
 - **Move or resize a button.** Drag the button to move it on the 6×6 grid. Drag an edge or corner to resize it. Buttons in the way move into an open space.
 - **Remove or add a button.** Point at a button and click “×” to remove it. Under “Add a button”, choose a control such as “+ Pause” to place it on the panel. If you run out of room, remove another button or make one smaller first.
 - **Undo a change.** Choose “Undo” or press Ctrl+Z to return to the previous layout. Choose “Back to the default” to restore the entire starting layout.
@@ -22,6 +24,8 @@ Connect OverRec to OBS, then find **“Add from OBS”** in “Home screen layou
 |---|---|
 | Switch to a scene | Choose “+ Scene…” and select a scene by name. Press its button on your wrist to switch to that scene. The current scene shows “On air”. |
 | Show or hide a source | Choose “+ Source…” and select the source under its scene name. Each press on your wrist switches the source between “Shown” and “Hidden”. You can select sources at the top level of a scene. Sources inside a group cannot be selected here. |
+
+![A home screen with scene and source buttons. The current scene shows “On air” and a removed source shows “Not found”](./img/panel-targets.png)
 
 If you rename or delete a scene or source in OBS, its button on your wrist shows “Not found”. Remove the button from the layout preview and select the scene or source you want to use.
 

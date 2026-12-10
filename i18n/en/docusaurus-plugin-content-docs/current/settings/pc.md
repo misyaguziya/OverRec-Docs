@@ -110,8 +110,6 @@ How OBS is used: the replay, the mic, where things are saved.
 
 ![The settings window's "OBS"](../img/settings-obs.png)
 
-{/* TODO: Retake settings-obs.png with “Start each replay fresh” visible. */}
-
 | Item | What it does |
 |---|---|
 | Replay buffer | Choose the length "Save replay" keeps (30 s, 60 s or 120 s) and press **"Set up in OBS"** |
@@ -132,8 +130,6 @@ The list of mics and "Chapters" are shown while OBS is connected.
 How the wrist panel appears, and the controller buttons.
 
 ![The settings window's "VR controls"](../img/settings-vr.png)
-
-{/* TODO: Retake settings-vr.png with “Home screen layout” visible. */}
 
 | Item | What it does |
 |---|---|
