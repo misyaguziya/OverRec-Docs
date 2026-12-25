@@ -16,6 +16,8 @@ const config: Config = {
   organizationName: 'misyaguziya',
   projectName: 'OverRec-Docs',
   onBrokenLinks: 'throw',
+  // Algolia のクローラーがサイトの持ち主を確かめるためのタグ。消すと検索の更新が止まるおそれがある
+  headTags: [{tagName: 'meta', attributes: {name: 'algolia-site-verification', content: 'CFA2C8D3F6ACA4AA'}}],
 
   // 日本語が元。英語は i18n/en/ に訳と英語の画面の画像を置く (`npm run write-translations -- --locale en` で文言の雛形)
   i18n: {
